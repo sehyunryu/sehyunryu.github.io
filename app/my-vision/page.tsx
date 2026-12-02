@@ -53,6 +53,7 @@ export default function MyVision() {
 
           <h3>03 · Interfaces that evolve</h3>
           <p>Build interfaces that can be updated reliably as our understanding of human intelligence and AI advances. These interfaces should keep human intent connected to growing external capabilities.</p>
+          <p>I also want to strengthen people’s ability to make decisions. I hope to help them fully explore their possibilities, draw on their intuition, and put their abilities into practice to improve their quality of life.</p>
 
           <h2>My work today</h2>
           <p>I study <strong>communication and artificial intelligence</strong>, from individual components to whole systems. My purpose is to expand what people can understand and do, and help human civilization move forward.</p>
