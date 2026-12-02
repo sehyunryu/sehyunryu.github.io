@@ -34,7 +34,7 @@ export default function MyVision() {
             <p><strong>Connect what a person can understand to what a person can make possible.</strong></p>
           </aside>
 
-          <h2>Information in. Intent into action.</h2>
+          <h2>Intent into action.</h2>
           <p>People need fast access to diverse information to form informed judgments. External intelligence must then translate their intentions into action accurately and quickly.</p>
           <p>Communication connects people, AI, and robots in this process. It is infrastructure for extending human intelligence into the physical world.</p>
 
