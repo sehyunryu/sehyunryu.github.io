@@ -25,7 +25,7 @@ export function SiteHeader({ activePage = "about" }: { activePage?: ActivePage }
       <nav className="nav-shell" aria-label="Primary navigation">
         <a className="brand" href="/">
           <img className="brand-sunflower" src="/skyblue-sunflower.png" alt="" width="507" height="492" />
-          <span className="brand-wordmark"><strong>Sehyun Ryu</strong><span className="brand-tagline"> | Wireless for Scalable Intelligence</span></span>
+          <span className="brand-wordmark"><strong>Sehyun Ryu</strong><span className="brand-tagline"> | Infrastructure for Extended Intelligence</span></span>
         </a>
         <div className="nav-links">{navigation}</div>
         <details className="mobile-nav">
