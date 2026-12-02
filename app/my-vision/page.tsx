@@ -58,7 +58,7 @@ export default function MyVision() {
           <p>Build interfaces that can be updated reliably as our understanding of human intelligence and AI advances. These interfaces should keep human intent connected to growing external capabilities.</p>
 
           <h2>My work today</h2>
-          <p>My interests include <strong>communication that is robust to environmental and channel changes</strong>, <strong>wireless infrastructure for Physical AI</strong>, <strong>AI agents that improve recursively</strong>, and <strong>enhancing human judgment</strong>. My purpose is to expand what people can understand and do, and help human civilization move forward.</p>
+          <p>My interests include <strong>robust communication under dynamic channel variations</strong>, <strong>wireless infrastructure for Physical AI</strong>, <strong>AI agents that improve recursively</strong>, and <strong>enhancing human judgment</strong>. My purpose is to expand what people can understand and do, and help human civilization move forward.</p>
           <p className="vision-contact">If this resonates with you, <a href="mailto:sh.ryu@postech.ac.kr">I would be happy to talk.</a></p>
         </article>
 
