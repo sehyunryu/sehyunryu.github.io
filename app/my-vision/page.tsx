@@ -43,7 +43,7 @@ export default function MyVision() {
           <p>I see Physical AI as a way to extend human intent into physical action. Communication connects people, AI, and robots so they can share observations, coordinate decisions, and respond to change. This expands what a person can accomplish beyond work with information alone.</p>
 
           <h2>Where I want to contribute</h2>
-          <p>I benefit from generations of human discovery. I want to use my time to contribute to that continuing progress in three ways.</p>
+          <p>I benefit from generations of human discovery. I want to use my time to contribute to that continuing progress in four ways.</p>
 
           <h3>01 · Reliable communication</h3>
           <p>Enable people, AI, and robots to exchange information reliably as environments change. Dependable communication makes coordinated decisions and physical action possible.</p>
@@ -51,9 +51,11 @@ export default function MyVision() {
           <h3>02 · Capable AI and efficient cooperation</h3>
           <p>Advance AI and its dependable implementation. Improve information search and exchange between people and AI, and among AI systems. Fast, accurate cooperation amplifies what each participant can accomplish.</p>
 
-          <h3>03 · Interfaces that evolve</h3>
+          <h3>03 · Better decisions and quality of life</h3>
+          <p>Strengthen people’s ability to make decisions. Help them fully explore their possibilities, draw on their intuition, and put their abilities into practice to improve their quality of life.</p>
+
+          <h3>04 · Interfaces that evolve</h3>
           <p>Build interfaces that can be updated reliably as our understanding of human intelligence and AI advances. These interfaces should keep human intent connected to growing external capabilities.</p>
-          <p>I also want to strengthen people’s ability to make decisions. I hope to help them fully explore their possibilities, draw on their intuition, and put their abilities into practice to improve their quality of life.</p>
 
           <h2>My work today</h2>
           <p>I study <strong>communication and artificial intelligence</strong>, from individual components to whole systems. My purpose is to expand what people can understand and do, and help human civilization move forward.</p>
