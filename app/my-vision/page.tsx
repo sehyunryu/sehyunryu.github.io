@@ -65,7 +65,7 @@ export default function MyVision() {
             <p className="eyebrow">The Skyblue Sunflower</p>
             <h2>Engineering is the art of enriching the world through truth.</h2>
             <p>The Skyblue Sunflower represents my commitment to truth, human capability, and shared progress.</p>
-            <p>White and blue represent truth, inquiry, humanity, and peace. Brown signifies balance; silver signifies reflection. The sunflower expresses human happiness and hope for the future.</p>
+            <p>White and blue represent truth, inquiry, humanity, and peace. Brown signifies balance. Silver signifies reflection. The sunflower expresses human happiness and hope for the future.</p>
           </div>
         </section>
       </main>
