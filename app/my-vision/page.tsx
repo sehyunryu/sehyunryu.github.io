@@ -38,6 +38,10 @@ export default function MyVision() {
           <p>People need fast access to diverse information to form informed judgments. External intelligence must then translate their intentions into action accurately and quickly.</p>
           <p>Communication connects people, AI, and robots in this process. It is infrastructure for extending human intelligence into the physical world.</p>
 
+          <h2>Physical AI extends our ability to act</h2>
+          <p>Physical AI brings intelligence into systems that perceive and act in the physical world. Through sensors, learning, and control, robots can interpret their surroundings, make decisions, and carry out tasks.</p>
+          <p>I see Physical AI as a way to extend human intent into physical action. Communication connects people, AI, and robots so they can share observations, coordinate decisions, and respond to change. This expands what a person can accomplish beyond work with information alone.</p>
+
           <h2>Where I want to contribute</h2>
           <p>I benefit from generations of human discovery. I want to use my time to contribute to that continuing progress in three ways.</p>
 
