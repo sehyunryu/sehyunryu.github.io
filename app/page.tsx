@@ -5,18 +5,18 @@ const publications = [
   {
     title: "Preprints",
     items: [
-      <><strong>[P1]</strong> <a href="https://arxiv.org/abs/2607.24872"> Sehyun Ryu, Yumin Kim, Minjae Lee, Hyun Jong Yang*, and John M. Cioffi*, “Self-Supervised Pretraining for Transmission-Relevant MIMO CSI Representation,” <em className="venue-mark arxiv-mark">arXiv</em>, 2026.</a></>,
       <><strong>[P2]</strong> <a href="https://arxiv.org/abs/2608.25393"> Sehyun Ryu, Seungmin Choi, Hyun Jong Yang*, and John M. Cioffi*, “End-to-End Mobility-Aware Multi-RIS Optimization via Blockage Detection and Closed-Form Riemannian Updates,” <em className="venue-mark arxiv-mark">arXiv</em>, 2026.</a></>,
       <><strong>[P3]</strong> Sehyun Ryu(=), Seunghyun Lee(=), John M. Cioffi, and Hyun Jong Yang*, “SEOCHO: Semantic Edge Orchestration for Conditional Handover in VLA Robotics,” submitted, 2026.</>,
       <><strong>[P4]</strong> Jeonghyun An(=), Sehyun Ryu(=), and Hyun Jong Yang*, “Contamination-Aware Task Allocation for Cell-Free Cloud-Robotic AMR Warehouses,” submitted to <em>IEEE Internet of Things Journal</em>, 2026.</>,
       <><strong>[P5]</strong> <a href="https://arxiv.org/abs/2608.01713"> Minwoo Kim, Hyeonsu Lyu, Sehyun Ryu, Sojeong Park, and Hyun Jong Yang*, “Temporal Channel Estimation for Generalized CSI Feedback,” <em className="venue-mark arxiv-mark">arXiv</em>, 2026.</a></>,
       <><strong>[P6]</strong> <a href="https://arxiv.org/abs/2608.28437"> Hyeonsu Lyu, Minwoo Kim, Sehyun Ryu, and Hyun Jong Yang*, “LUCID: An Agentic AI Framework on Digital-Twin in the Loop for QoS-Guaranteeing Robotic Control,” <em className="venue-mark arxiv-mark">arXiv</em>, 2026.</a></>,
     ],
-    tags: [[1, 3], [2], [2, 4], [2, 3], [1, 4], [1, 2, 4]],
+    tags: [[2], [2, 4], [2, 3], [1, 4], [1, 2, 4]],
   },
   {
     title: "International Journals",
     items: [
+      <><strong>[J8]</strong> <a href="https://arxiv.org/abs/2607.24872">Sehyun Ryu, Yumin Kim, Minjae Lee, Hyun Jong Yang*, and John M. Cioffi*, “Self-Supervised Pretraining for Transmission-Relevant MIMO CSI Representation,” <em className="venue-mark journal-mark">IEEE Transactions on Wireless Communications</em>, accepted, 2026.</a></>,
       <><strong>[J7]</strong> <a href="https://ieeexplore.ieee.org/document/11677374"> Minjae Lee, Sehyun Ryu, Hosung Joo, Seungmin Choi, and Hyun Jong Yang*, “Importance-Aware CSI Feedback with Adaptive Latent Truncation,” <em className="venue-mark journal-mark">IEEE Transactions on Vehicular Technology</em>, vol. 75, no. 11, pp. 29107–29111, 2026.</a></>,
       <><strong>[J6]</strong> <a href="https://ieeexplore.ieee.org/abstract/document/11543360">Hosung Joo(=), Seungmin Choi(=), Sehyun Ryu, and Hyun Jong Yang*, “Compressed-CSI Feedback with Near Real-time Domain Adaptation,” <em className="venue-mark journal-mark">IEEE Transactions on Communications</em>, vol. 74, pp. 11048–11061, 2026.</a></>,
       <><strong>[J5]</strong> <a href="https://ieeexplore.ieee.org/abstract/document/11480097">Hyun Jong Yang, Howon Lee*, Kyuhong Shim, Jeongho Kwak, Hyunsoo Kim, Donghoon Kim, Sehyun Ryu, Jaehyun Choi, Youbin Kim, Chanjun Moon, Michael Ryoo, and Byonghyo Shim*, “Advancing Multi-Robot Networks via MLLM-Driven Sensing, Communication, and Computation: A Comprehensive Survey,” <em className="venue-mark journal-mark">IEEE Communications Surveys and Tutorials</em>, vol. 28, pp. 5833–5871, 2026.</a></>,
@@ -25,7 +25,7 @@ const publications = [
       <><strong>[J2]</strong> <a href="https://ieeexplore.ieee.org/abstract/document/11215681">Seungmin Choi(=), Hosung Joo(=), Sehyun Ryu, Tommaso Melodia, and Hyun Jong Yang*, “Performance-Guaranteed CSI Feedback via Model-Free Incremental Residual Compression Framework,” <em className="venue-mark journal-mark">IEEE Wireless Communications Letters</em>, vol. 15, pp. 880–884, 2025.</a></>,
       <><strong>[J1]</strong> <a href="https://ieeexplore.ieee.org/abstract/document/10609362">Sehyun Ryu(=), Jonggyu Jang(=), and Hyun Jong Yang*, “Noise Variance Optimization in Differential Privacy: A Game-Theoretic Approach Through Per-Instance Differential Privacy,” <em className="venue-mark journal-mark">IEEE Access</em>, vol. 12, pp. 103104–103118, 2024.</a></>,
     ],
-    tags: [[1, 3], [2, 3], [1, 4], [1, 2, 3], [4], [1, 3], [4]],
+    tags: [[1, 3], [1, 3], [2, 3], [1, 4], [1, 2, 3], [4], [1, 3], [4]],
   },
   {
     title: "International Conference Proceedings",
